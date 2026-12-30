@@ -1,0 +1,13 @@
+{
+  "name": "sincemark-local",
+  "owner": {
+    "name": "Sincemark contributors"
+  },
+  "plugins": [
+    {
+      "name": "sincemark",
+      "source": "./",
+      "description": "Save and review local Git working tree snapshots with Node.js 20 or later."
+    }
+  ]
+}

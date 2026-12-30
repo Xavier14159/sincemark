@@ -1,0 +1,6 @@
+{
+  "name": "sincemark",
+  "version": "0.1.0",
+  "description": "Mark a Git working tree and review changes since that point, even when you started with local edits.",
+  "license": "MIT"
+}

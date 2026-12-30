@@ -1,0 +1,8 @@
+node_modules/
+*.patch
+*.tgz
+*.log
+.env*
+.DS_Store
+review.html
+coverage/

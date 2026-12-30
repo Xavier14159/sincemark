@@ -1,0 +1,11 @@
+{
+  "name": "sincemark",
+  "version": "0.1.0",
+  "description": "Review the changes since a local working tree snapshot, including edits to previously dirty files.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "sincemark": "./bin/sincemark.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["claude-code", "git", "diff", "review", "snapshot"]
+}
